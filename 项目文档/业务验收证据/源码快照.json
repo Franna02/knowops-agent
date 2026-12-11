@@ -1,0 +1,328 @@
+{
+  "application_version": "0.1.0",
+  "migration": "0009_uat_terminal_runs",
+  "algorithm": "sha256(path + NUL + file_sha256 + LF), sorted paths",
+  "aggregate_sha256": "f0947556d6c1735c53b5871e4f18f7046f58d0823552d937390f59705c6ecc17",
+  "files": [
+    {
+      "path": "backend/alembic.ini",
+      "sha256": "61f3e38cc87aeeb1e17d1b83b05dc51e775a173ad06c5df047f838e3d411a175"
+    },
+    {
+      "path": "backend/app/__init__.py",
+      "sha256": "7526475c51e7af4dfd5296fc264c1386ab5cf66e4bd95de4bc7c42abbeede0c1"
+    },
+    {
+      "path": "backend/app/api/__init__.py",
+      "sha256": "4155132c1b9f8125937a41b8fc2a5ccc8b918322a3a633d906c42201f8d10ee4"
+    },
+    {
+      "path": "backend/app/api/access.py",
+      "sha256": "e7e6368b87ff2bb04786f380e442dc843cd09a4d268dc4af6006def3c56a7d1a"
+    },
+    {
+      "path": "backend/app/api/errors.py",
+      "sha256": "0cf436ed09ae63645de38aa8439b8c897ae8c7e702e786360fc4bc4128cbd88d"
+    },
+    {
+      "path": "backend/app/api/router.py",
+      "sha256": "1d137969e8fa1f10c9fe0d6474262d52e841e0b555668fab2fa33f60e331a8c3"
+    },
+    {
+      "path": "backend/app/api/routes/__init__.py",
+      "sha256": "2f6aea91816c192094d509e482bc399e00a2b1398b50f1fbe3bb97ddeb2cd8d0"
+    },
+    {
+      "path": "backend/app/api/routes/agent.py",
+      "sha256": "7e61fe197ea831779dd969fa5e104b34b366fb0959b98d028e4f67c286f37975"
+    },
+    {
+      "path": "backend/app/api/routes/auth.py",
+      "sha256": "b268e85a93844cb838b8994f48f5073f4642bcaa8c4564865d5522f4792fd5b4"
+    },
+    {
+      "path": "backend/app/api/routes/files.py",
+      "sha256": "2eb1933b533f8f432ef3dbe97bace2af0fa23b1126ae5764ca82f353741543ce"
+    },
+    {
+      "path": "backend/app/api/routes/health.py",
+      "sha256": "35fa52bd5a55dddac590994a1e5386165a067c1db9788e2cbb038085bb7f0dfe"
+    },
+    {
+      "path": "backend/app/api/routes/knowledge.py",
+      "sha256": "0e844851b75c45da5c56e1027b915e46a4a75c517393062a62a2281201c2b126"
+    },
+    {
+      "path": "backend/app/api/routes/members.py",
+      "sha256": "9b89bc09d7a05c7d0833d835a72f7ddbf10674036f011575d2a2f96622b739fe"
+    },
+    {
+      "path": "backend/app/api/routes/resources.py",
+      "sha256": "0f2e93b3908b4ec41be2ee4abace30681a4e89d9c2e78ff000add0e2a9b9f779"
+    },
+    {
+      "path": "backend/app/api/routes/retrieval.py",
+      "sha256": "5bfb1e5fe795506dba10e9649b5f4b4597768721fb4f1530d9adb063b4e2b0c4"
+    },
+    {
+      "path": "backend/app/api/routes/tickets.py",
+      "sha256": "fb888195b9cc07449b9e5014c0f6e702877152e22b46192ffd833fa4c69a3b2a"
+    },
+    {
+      "path": "backend/app/core/__init__.py",
+      "sha256": "8865bd709d7599eb4f349ca08f6f4b37938da54a46a58aeafc28f6a689d4f92f"
+    },
+    {
+      "path": "backend/app/core/config.py",
+      "sha256": "f11026ea81ba7a316d6c654c3567500ee33a5b67d5e527b01cff280ecfb6ef0d"
+    },
+    {
+      "path": "backend/app/db/__init__.py",
+      "sha256": "cd0a0b068100c891a990ea3f9098e38ce753e580d923d6accd697a36d9137d58"
+    },
+    {
+      "path": "backend/app/db/base.py",
+      "sha256": "6769a5375cde4ef8d47fe195da24160d9f414c6976d02f789c4877f33defd4fd"
+    },
+    {
+      "path": "backend/app/db/migration_config.py",
+      "sha256": "88560d50edf86501b3fdf97b06195c82e639473994f6a78b32185e0df4d4429a"
+    },
+    {
+      "path": "backend/app/db/session.py",
+      "sha256": "b10454d604fbf31a25d4415f0f8f91492a76412a668a96ec071ec09f9f9d0000"
+    },
+    {
+      "path": "backend/app/main.py",
+      "sha256": "a47dbf2192da8ade479d5cfab9477f2251ef8859c7d7afd7a8dd5ec257d8daa6"
+    },
+    {
+      "path": "backend/app/models/__init__.py",
+      "sha256": "3c8591c6bc9f4060c0cc420dfaad00b19022ec24954bf70259fa8826da7ca3b7"
+    },
+    {
+      "path": "backend/app/models/auth.py",
+      "sha256": "8b6b7005d68d4a36f0298c52c6555768f5949c06584454ef75b4f44d75a88a2e"
+    },
+    {
+      "path": "backend/app/models/conversations.py",
+      "sha256": "3231641ae7f0919028dd9a9c7cc72df5339c7bc067d8359b71f3fb9ebe67745d"
+    },
+    {
+      "path": "backend/app/models/files_members.py",
+      "sha256": "9d47e02d3dc97ec2ae5d4d0089d596abf5af6bbce4680599634a6644069bd9ee"
+    },
+    {
+      "path": "backend/app/models/identity.py",
+      "sha256": "a2ef2257fe19cd23d78aa7235465c3591e1483af03e27c52b360380b88faf2ef"
+    },
+    {
+      "path": "backend/app/models/knowledge.py",
+      "sha256": "5b65278d817e7093b8a498694ee0364f2c59d5162bf6b9477408c56aab819602"
+    },
+    {
+      "path": "backend/app/models/operations.py",
+      "sha256": "b11964c182a5b83113fa52da91b21b45495061a24f3d9ca1052b635c7128093f"
+    },
+    {
+      "path": "backend/app/models/tickets.py",
+      "sha256": "3c74fa4f740966bac1c2582ed71b055c988604d232fd4b74b86700e12abe7280"
+    },
+    {
+      "path": "backend/app/schemas/__init__.py",
+      "sha256": "8f40f1a171933525b18f19d754cf6a04af425104d2ba1199ebc0d2ea873a7907"
+    },
+    {
+      "path": "backend/app/schemas/agent.py",
+      "sha256": "b94fb46bad308f9ece7304c6f24f82974475429a5b040df0b687fd7d0923bdfd"
+    },
+    {
+      "path": "backend/app/schemas/auth.py",
+      "sha256": "6c750114dac0617ebc01669704311fe86f782ab3bdf443a890c6bfde0a51732e"
+    },
+    {
+      "path": "backend/app/schemas/health.py",
+      "sha256": "2c0ecdca5bc8752161f5c6a69271b9f5d367dd5c00bc3a3b64ce98992e24a9bd"
+    },
+    {
+      "path": "backend/app/schemas/knowledge.py",
+      "sha256": "2705acd00ba21c8bf44510744b806f982a025db22cdd1dd16ef983a9afc67241"
+    },
+    {
+      "path": "backend/app/schemas/members.py",
+      "sha256": "c1201d1d8708bd7b3789d5ffb0b47ec2317995cf0ad9ee3265fce99e1c681905"
+    },
+    {
+      "path": "backend/app/schemas/tickets.py",
+      "sha256": "5b0157012c48a73c10a746d1a2817445230d289b9c19604f9d5cc34c16e3c331"
+    },
+    {
+      "path": "backend/app/services/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "backend/app/services/answers.py",
+      "sha256": "baa8fb229d1710b749baa7126f062ccece0fea564691414d7c80a3451b439fdb"
+    },
+    {
+      "path": "backend/app/services/document_files.py",
+      "sha256": "8624c506af5c4f81db4bfba7d8bd173b934a04939c3e6977f2a61e9ed7c8c138"
+    },
+    {
+      "path": "backend/app/services/drafts.py",
+      "sha256": "d501cadbfb4d2159c322a051d43eb8c260b5c825ef5bd430342205dc0c92e51b"
+    },
+    {
+      "path": "backend/app/services/embeddings.py",
+      "sha256": "65500e5913d20f7499659d393ac5ad623388cb49a2378a19733c40c293948cb7"
+    },
+    {
+      "path": "backend/app/services/files.py",
+      "sha256": "41685903291e7777862f0463233785a614d914a56d478bdc439f7ae03c27053e"
+    },
+    {
+      "path": "backend/app/services/indexing.py",
+      "sha256": "f07c41765937318c9e2cb0f3d207128bb7df61d680b423f4ae1c66fb47039465"
+    },
+    {
+      "path": "backend/app/services/knowledge.py",
+      "sha256": "6fc4af5064cb6f93109ad2869fc7847450bf1db3def1e8438f8cb153a39b656d"
+    },
+    {
+      "path": "backend/app/services/text_processing.py",
+      "sha256": "32474182224d26265b4e8a723af516d1216be6bbd3bfdde2c4b7015a7df1db31"
+    },
+    {
+      "path": "backend/app/services/tickets.py",
+      "sha256": "f3f683d9dac14acc389f1ff47d4c39b4d64402d29b904ef7032887bbd00ecc9f"
+    },
+    {
+      "path": "backend/app/worker.py",
+      "sha256": "77da4a3aac507f595dbce2fb8924d75680c206e369366fefd3d535bd200ea00f"
+    },
+    {
+      "path": "backend/migrations/env.py",
+      "sha256": "f2ac9a831dcab34a46fc5d0b527ad57c77123531cf0b31b8e5505c7bf47dbe58"
+    },
+    {
+      "path": "backend/migrations/versions/0001_database_foundation.py",
+      "sha256": "60963b496aeaf51b4756cb13b4a357343e3f7167c3e244ec8e4fb169754b0832"
+    },
+    {
+      "path": "backend/migrations/versions/0002_business_tables_create_business_tables.py",
+      "sha256": "dde44e570f01750bd3b10fbb8e91d4e3bfb769ff668af08045d93220a94fe40f"
+    },
+    {
+      "path": "backend/migrations/versions/0003_business_guards.py",
+      "sha256": "92a7536a5d27be639c0fae1d69270172824aef189e4016181c6f8df9adb06884"
+    },
+    {
+      "path": "backend/migrations/versions/0004_auth_sessions.py",
+      "sha256": "db7eb327e15d7fc87d89b76ffc377072a4e9287bb1ac2c9e3a2c8a80fb03ed05"
+    },
+    {
+      "path": "backend/migrations/versions/0005_files_members_files_and_member_management.py",
+      "sha256": "32f1368682652acfbb59fe6d97ce2c73ad8c6c8e259d70654bf4bd02317bb3dc"
+    },
+    {
+      "path": "backend/migrations/versions/0006_knowledge_uploads_knowledge_management_uploads.py",
+      "sha256": "6608b8913ac43701fab17aa4d378ca42b828838c6ee3ca24f62599e80853e3aa"
+    },
+    {
+      "path": "backend/migrations/versions/0007_document_processing.py",
+      "sha256": "5ca63fe196d2d3a0c461e0ba5ff89735945da6708e60b11a50047357e25c68bf"
+    },
+    {
+      "path": "backend/migrations/versions/0008_conversation_agent.py",
+      "sha256": "f99d41046769ed65a8cb6e745a7136a656340996b098b44a780f64ff8f735874"
+    },
+    {
+      "path": "backend/migrations/versions/0009_uat_terminal_runs.py",
+      "sha256": "9cb8de50650b9be6aa21ce78e275f4ec5311c61603077e0d590d7e0b3441a374"
+    },
+    {
+      "path": "backend/pyproject.toml",
+      "sha256": "0bc6b77bb682e2db2e7e32c0d99729943b2c94d3ae0aaf2c4c4b98803629ee11"
+    },
+    {
+      "path": "backend/requirements-dev.in",
+      "sha256": "ddfd137a1094ba9ebf3a0d3b767531462072cbc374aaa39be53dcb4ed2d1c484"
+    },
+    {
+      "path": "backend/requirements-dev.lock",
+      "sha256": "36b33041f8c8debe8ff0d9d09c7169070ddd52a369ef3420130b78c5100cf83b"
+    },
+    {
+      "path": "backend/requirements.in",
+      "sha256": "e25bfab632d13f200657fbb0e7b6f0496ee35fb97d2b505248f393b0f488c0d7"
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "c0048ca3040a9fde0e7dc6533530ddc2f2878acc81fa10fd3907b7d7c4335fd5"
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "8be26ef744319b21db3c8d3ee282143a471448ef3c2f5a5c1a2966d099955066"
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "ce908125fde94494e292a03f9c1fc8313c1baa4eda87d8320737e07c1da44d33"
+    },
+    {
+      "path": "frontend/src/App.tsx",
+      "sha256": "187093b4447894f19a684ad06cc3802dc78bf472ee06e873d593c79ff2777d02"
+    },
+    {
+      "path": "frontend/src/Assistant.tsx",
+      "sha256": "15f8fca92205f01a3670d7a4938cf8be391b6d7a3e8f7c5dc61c2219b655bd84"
+    },
+    {
+      "path": "frontend/src/Attachments.tsx",
+      "sha256": "742f437156497c64c45316f8309d9dfb64a817b5aa5a8825b77261a9edaf2658"
+    },
+    {
+      "path": "frontend/src/Knowledge.tsx",
+      "sha256": "5a681eaa7898541b4b280fe68c9e50a40f4c8d1d2143e7d2accc8085391d21dc"
+    },
+    {
+      "path": "frontend/src/KnowledgeSearch.tsx",
+      "sha256": "e6891d5894439d73d95690aa06064d62c7373dcf8d25d2849613399630d2101c"
+    },
+    {
+      "path": "frontend/src/Members.tsx",
+      "sha256": "9bd25b0aa1e7d810274a440c68f2c2986be0fb68a81b5e90a85edf74421624ae"
+    },
+    {
+      "path": "frontend/src/Tickets.tsx",
+      "sha256": "8ad9b4dbac1718b25c65f92d32d20aaa244df8e86fa1a43ebb011aaf455c9d31"
+    },
+    {
+      "path": "frontend/src/api.ts",
+      "sha256": "7c826e8bf5056cb7190292bc47eeb00bc1a587909f5703c324f4f3388cf15e77"
+    },
+    {
+      "path": "frontend/src/main.tsx",
+      "sha256": "421d99e6173741894a6ec5bdbf1d7da519f25c346a842892ddd00110401721d8"
+    },
+    {
+      "path": "frontend/src/policy.ts",
+      "sha256": "5c8cc5b6133a7042f47f4778bf2c9fd322f52265f35d16c6862057457fed5f78"
+    },
+    {
+      "path": "frontend/src/styles.css",
+      "sha256": "1f5305fbd084f4e2df0cfee98dbd30d9d2b807d50b039b1d9cb689fec2254965"
+    },
+    {
+      "path": "frontend/src/types.ts",
+      "sha256": "ea6338a89b71cf0a26d0fc53e3ea5520deac4c8aadfab11ff84bf9f8e10fd73b"
+    },
+    {
+      "path": "frontend/src/ui.tsx",
+      "sha256": "a9451b1b9cb70e2c296f8977db4fd45008f28ef476bfdd7213bb253398e38088"
+    },
+    {
+      "path": "frontend/tsconfig.json",
+      "sha256": "8b4996242fea109d888ff2bc57265a986127db33cc65c20b9933c5870a718fb5"
+    }
+  ]
+}

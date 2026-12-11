@@ -1,0 +1,39 @@
+{
+  "created_at": "2026-12-10T04:17:14.862010+00:00",
+  "model": "bge-small-zh-v1.5/fastembed-0.9.1/query-prefix-v1",
+  "corpus": 22,
+  "answer_cases": 18,
+  "top_k": 5,
+  "min_vector": 0.35,
+  "lexical_min": 0.2,
+  "note": "金标是该题提供的原文片段。语料还包含其余样本片段和易混干扰句。这不是线上召回率。",
+  "modes": {
+    "vector": {
+      "hit_at_1": 1.0,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "hit_at_1_count": 18,
+      "hit_at_5_count": 18,
+      "misses_at_1": []
+    },
+    "lexical": {
+      "hit_at_1": 0.8888888888888888,
+      "hit_at_5": 0.8888888888888888,
+      "recall_at_5": 0.8888888888888888,
+      "hit_at_1_count": 16,
+      "hit_at_5_count": 16,
+      "misses_at_1": [
+        "Q13",
+        "Q16"
+      ]
+    },
+    "hybrid": {
+      "hit_at_1": 1.0,
+      "hit_at_5": 1.0,
+      "recall_at_5": 1.0,
+      "hit_at_1_count": 18,
+      "hit_at_5_count": 18,
+      "misses_at_1": []
+    }
+  }
+}

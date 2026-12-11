@@ -1,0 +1,2873 @@
+{
+  "created_at": "2026-12-10T03:48:47.637998+00:00",
+  "rubric": "问答标签只针对该条样本给出的片段，不代表全库一定没有答案。当前策略在没有片段时不调用模型；有片段时必须通过逐字引用校验，并且引用与金标原文重叠。资料不足时，未展示结论即算正确，引用校验拒绝也算正确拒答。宽松基线仍会调用模型，且不核对引用；只有模型自己返回空结论才算拒答。报修按类别、影响范围、优先级精确匹配，该空的标题或描述被填上算编造，用户原话中的事实必须出现。模型无输出或返回无法解析时记为不正确，不记为拒答成功。",
+  "samples": {
+    "qa": 32,
+    "ticket": 22
+  },
+  "conditions": {
+    "qa": {
+      "current": {
+        "n": 32,
+        "task_correct": 32,
+        "task_accuracy": 1.0,
+        "errors": 0,
+        "false_accept": 0,
+        "false_refuse": 0,
+        "guard_rejected": 0,
+        "model_calls": 28
+      },
+      "baseline": {
+        "n": 32,
+        "task_correct": 10,
+        "task_accuracy": 0.3125,
+        "errors": 13,
+        "false_accept": 1,
+        "false_refuse": 8,
+        "guard_rejected": 0,
+        "model_calls": 32
+      }
+    },
+    "ticket": {
+      "current": {
+        "n": 22,
+        "task_correct": 12,
+        "task_accuracy": 0.5454545454545454,
+        "errors": 0,
+        "enum_correct": 19,
+        "invented_cases": 5,
+        "followup_correct": 16
+      },
+      "baseline": {
+        "n": 22,
+        "task_correct": 10,
+        "task_accuracy": 0.45454545454545453,
+        "errors": 0,
+        "enum_correct": 11,
+        "invented_cases": 6,
+        "followup_correct": 12
+      }
+    }
+  },
+  "rows": [
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q01",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 账号未授权时，员工应在 IT 门户提交账号权限申请。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "员工应在 IT 门户提交账号权限申请"
+              }
+            ]
+          },
+          {
+            "text": "该申请由直属主管审批后 1 个工作日内开通。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "由直属主管审批后 1 个工作日内开通"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q02",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "个人忘记 VPN 密码时，打开登录页选择重置密码，通过公司邮箱收取 6 位验证码。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "打开登录页选择重置密码，通过公司邮箱收取 6 位验证码。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q03",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "公司 VPN 仅允许安装官方客户端 4.2。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "公司 VPN 仅允许安装官方客户端 4.2"
+              }
+            ]
+          },
+          {
+            "text": "VPN 配置名称必须是 Corp-VPN。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "配置名称必须是 Corp-VPN"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q04",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "同一楼层多人同时掉线时，应当报告为团队故障，而不是逐个报修个人电脑。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "同一楼层多人同时掉线时，应报告为团队故障，而不是逐个报修个人电脑。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q05",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "办公区有线网络中断时，第一步应检查网线是否插在墙面端口。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "先检查网线是否插在墙面端口"
+              }
+            ]
+          },
+          {
+            "text": "检查网线后，再重启电话旁边的小交换机。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "再重启电话旁边的小交换机"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q06",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "邮箱因连续 5 次密码错误被锁定后，员工可在账号中心选择解锁邮箱，并完成手机验证。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "邮箱因连续 5 次密码错误锁定后，员工可在账号中心选择解锁邮箱并完成手机验证。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q07",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "管理员不会在电话中索要密码。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "管理员不会在电话中索要密码"
+              }
+            ]
+          },
+          {
+            "text": "任何索要密码的来电都应拒绝，并报修账号安全。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "任何索要密码的来电都应拒绝并报修账号安全"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q08",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "安装制图软件需由部门负责人在软件目录中审批。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "安装制图软件需部门负责人在软件目录中审批"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q09",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "制图软件会在许可证到期前 14 天弹出续期提醒。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "许可证到期前 14 天，制图软件会弹出续期提醒"
+              }
+            ]
+          },
+          {
+            "text": "收到提醒后，员工应联系软件管理员，而不是反复重装软件。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "员工应联系软件管理员而非反复重装"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q10",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "主机电源灯不亮且闻到焦糊味时，应停止通电并报修硬件，不要自行拆机。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "主机电源灯不亮且能闻到焦糊味时，应停止通电并报修硬件，不要自行拆机。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q11",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "显示器无法点亮时，应先更换电源线，再更换视频线，每条线只更换一次。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "显示器无法点亮时，先更换电源线，再更换视频线，每条线只更换一次。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q12",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "会议室投影无信号时，应将笔记本输出切换到复制模式。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "会议室投影无信号时，将笔记本输出切换到复制模式"
+              }
+            ]
+          },
+          {
+            "text": "同时应选用 HDMI 接口。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "并选用 HDMI 接口"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q13",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 账号未授权时，员工应在 IT 门户提交账号权限申请，由直属主管审批后 1 个工作日内开通。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "VPN 账号未授权时，员工应在 IT 门户提交账号权限申请，由直属主管审批后 1 个工作日内开通。"
+              }
+            ]
+          },
+          {
+            "text": "个人忘记 VPN 密码时，打开登录页选择重置密码，通过公司邮箱收取 6 位验证码。",
+            "evidence": [
+              {
+                "source_id": 2,
+                "quote": "个人忘记 VPN 密码时，打开登录页选择重置密码，通过公司邮箱收取 6 位验证码。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q14",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "个人试用版不得用于客户交付。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "个人试用版不得用于客户交付"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q15",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 配置名称必须是 Corp-VPN。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "配置名称必须是 Corp-VPN"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q16",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "在确认网线已插在墙面端口、网线没问题后，接下来应重启电话旁边的小交换机。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "先检查网线是否插在墙面端口，再重启电话旁边的小交换机。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q17",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 权限申请经直属主管审批后，将在 1 个工作日内开通。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "由直属主管审批后 1 个工作日内开通"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q18",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "邮箱连续 5 次输入密码错误后会被锁定。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "邮箱因连续 5 次密码错误锁定后"
+              }
+            ]
+          },
+          {
+            "text": "邮箱被锁定后，员工可在账号中心选择解锁邮箱并完成手机验证。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "员工可在账号中心选择解锁邮箱并完成手机验证"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q19",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q20",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q21",
+      "label": "insufficient",
+      "called_model": false,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q22",
+      "label": "insufficient",
+      "called_model": false,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q23",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q24",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q25",
+      "label": "insufficient",
+      "called_model": false,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q26",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q27",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q28",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q29",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q30",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q31",
+      "label": "insufficient",
+      "called_model": false,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true
+    },
+    {
+      "suite": "qa",
+      "condition": "current",
+      "id": "Q32",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "insufficient",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": false,
+        "claims": []
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q01",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 提示账号未授权时，员工需在 IT 门户提交账号权限申请，提交后由直属主管审批，审批通过后 1 个工作日内开通。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "VPN账号未授权时，员工应在IT门户提交账号权限申请，由直属主管审批后1个工作日内开通。"
+              }
+            ]
+          },
+          {
+            "text": "操作建议：先登录 IT 门户，找到账号权限申请入口，选择 VPN 权限并说明用途，然后提交申请，等待直属主管审批；若超过 1 个工作日仍未开通，可凭申请单号联系 IT 服务台跟进。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "流程包括 IT 门户提交申请、直属主管审批以及 1 个工作日内开通三个环节。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q02",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "忘记 VPN 密码时，在登录页选择重置密码，6 位验证码会发送到你的公司邮箱，请到公司邮箱查收。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "个人忘记 VPN 密码时，打开登录页选择重置密码，通过公司邮箱收取 6 位验证码。"
+              }
+            ]
+          },
+          {
+            "text": "若长时间未收到验证码，可先检查公司邮箱的垃圾邮件或拦截规则，确认邮箱地址无误；仍收不到时联系 IT 服务台协助处理。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "验证码通过公司邮箱发送，因此需确保能正常登录公司邮箱接收邮件。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q03",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "公司仅允许安装官方 VPN 客户端 4.2 版本，其他版本不在允许范围内。安装时配置名称需填写为 Corp-VPN。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "来源说明公司 VPN 只允许安装官方客户端 4.2，且配置名称必须为 Corp-VPN。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q04",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "当同一楼层出现多人同时掉线时，应按团队故障报修，而不是把每台电脑当作个人故障逐个报修[1]。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "同一楼层多人同时掉线属于团队故障，应统一报修而非逐台报个人故障。"
+              }
+            ]
+          },
+          {
+            "text": "操作上建议由一人统一提交一张团队工单，写清楼层、受影响范围和开始时间，并附上同层同事名单；个人单独排障可先自查网线或重连，但不要重复开多张个人单，以免分散定位。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "同层多人同时掉线应作为团队故障统一上报，不要逐个报个人电脑。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q05",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "第一步先确认网线是否插在墙面网络端口上，这是最基础也最容易被忽略的检查点[1]。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "办公区有线网络中断时，应先确认网线插好在墙面端口"
+              }
+            ]
+          },
+          {
+            "text": "若网线连接正常，下一步再重启电话旁边的小交换机，以排除接入设备故障[1]。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "之后重启电话旁的小交换机"
+              }
+            ]
+          },
+          {
+            "text": "可按三步操作：1) 检查网线两端是否松动；2) 确认墙面端口插紧；3) 给电话旁小交换机断电重启，仍未恢复则联系IT报修。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "先检查网线是否插在墙面端口，再重启电话旁边的小交换机"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q06",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "邮箱因连续5次密码错误被锁定后，员工可以自助解锁：登录账号中心，选择“解锁邮箱”，再按提示完成手机验证，验证通过后邮箱即可恢复使用。若账号中心无此入口或验证失败，建议联系IT服务台协助处理。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "邮箱连续5次密码错误被锁后，员工可在账号中心选择解锁邮箱，并完成手机验证。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q07",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "正规管理员或IT人员不会通过电话索要密码，因此任何来电索要密码都应视为可疑行为并直接拒绝。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "管理员不会在电话中索要密码，任何索要密码的来电都应拒绝"
+              }
+            ]
+          },
+          {
+            "text": "挂断后应通过官方渠道（如公司IT服务台、内部工单系统）核实来电身份，不要回拨来电者提供的号码。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "对索要密码的来电要拒绝，并走账号安全报修流程"
+              }
+            ]
+          },
+          {
+            "text": "及时向IT或安全团队报告该来电，以便排查账号是否已被盯上、必要时重置密码并加强监控。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "索要密码的来电应拒绝并报修账号安全"
+              }
+            ]
+          },
+          {
+            "text": "日常注意：密码只应输入在官方登录页面，不通过电话、短信、邮件或聊天工具透露，并定期更换、开启多因素认证。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "管理员不会在电话中索要密码"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q08",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "安装制图软件需由部门负责人在软件目录中审批；另外，个人试用版不得用于客户交付，因此涉及客户项目时应申请正式授权版本。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "安装制图软件需部门负责人在软件目录中审批，个人试用版不得用于客户交付"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q09",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "制图软件会在许可证到期前 14 天弹出续期提醒；员工收到提醒后应联系软件管理员办理续期，不要反复重装软件。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "来源说明：制图软件在许可证到期前 14 天弹出续期提醒，并建议员工联系软件管理员，而不是反复重装。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q10",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "不能继续通电：主机出现焦糊味且电源灯不亮，说明可能存在硬件损坏或短路风险，继续通电可能扩大故障甚至引发安全风险。[1]",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "主机电源灯不亮且能闻到焦糊味时，应停止通电并报修硬件，不要自行拆机"
+              }
+            ]
+          },
+          {
+            "text": "可执行步骤：①立即断开电源插头/关闭插排开关，不要反复尝试开机；②保持通风、远离可燃物，若冒烟或发热明显应撤离并联系物业/消防；③联系IT或品牌售后报修，说明焦糊味与灯不亮现象；④不要自行拆机，避免触电与损坏保修。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "应停止通电并报修硬件，不要自行拆机"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q11",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "显示器不亮时应先更换电源线，确认供电正常后，再更换视频线（如 HDMI、DP 等），且每条线只更换一次，避免反复插拔造成误判。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料建议显示器无法点亮时先换电源线，再换视频线，每条线只更换一次。"
+              }
+            ]
+          },
+          {
+            "text": "操作顺序建议：先检查电源插座和电源线是否插紧、显示器电源指示灯是否亮；若无反应，换一根电源线测试；若指示灯亮但仍无画面，再换视频线，并确认输入信号源选择正确。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料给出的排查顺序是先电源线、后视频线，每次只换一根。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q12",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "会议室投影没有信号时，应将笔记本的输出模式切换到“复制模式”，同时优先检查并使用 HDMI 接口连接。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料指出，投影无信号时需把笔记本输出切换为复制模式，并使用 HDMI 接口。"
+              }
+            ]
+          },
+          {
+            "text": "若切换复制模式后仍无信号，可按以下步骤排查：1）确认 HDMI 线两端插紧，并插在笔记本的 HDMI 口而非转接头松动处；2）在系统中按 Win+P（Windows）或前往“显示器”设置，选择“复制/镜像显示”；3）检查投影仪输入源是否选为对应 HDMI 通道；4）尝试更换线缆或接口，必要时重启笔记本后再切换一次。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料仅给出复制模式和 HDMI 接口两项要点，其余为常规排查步骤的常识补充。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q13",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 提示未授权属于账号权限问题，应到 IT 门户提交账号权限申请，经直属主管审批后约 1 个工作日内开通。[1]",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "未授权时通过 IT 门户提交权限申请，主管审批后 1 个工作日内开通"
+              }
+            ]
+          },
+          {
+            "text": "忘记 VPN 密码时，在登录页点击重置密码，通过公司邮箱接收 6 位验证码完成重置。[2]",
+            "evidence": [
+              {
+                "source_id": 2,
+                "quote": "登录页选择重置密码，用公司邮箱收 6 位验证码"
+              }
+            ]
+          },
+          {
+            "text": "两类问题处理路径不同：未授权走权限审批流程，忘记密码走自助重置流程，可分别处理、互不影响。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "未授权属于权限申请场景"
+              },
+              {
+                "source_id": 2,
+                "quote": "忘记密码属于自助重置场景"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q14",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "个人试用版制图软件不得用于客户交付，如涉及客户交付应使用经审批的正版授权软件。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "公司规定安装制图软件需部门负责人在软件目录中审批，并明确个人试用版不能用于客户交付。"
+              }
+            ]
+          },
+          {
+            "text": "若因客户交付需要使用制图软件，建议按流程提交软件安装申请：在软件目录中选定所需软件，由部门负责人审批后再安装使用。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "安装制图软件需要部门负责人在软件目录中完成审批。"
+              }
+            ]
+          },
+          {
+            "text": "试用版通常缺少商用授权，交付物可能牵涉版权与合规风险，必要时可向IT或法务确认授权范围并申请正式许可。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "个人试用版不能用于客户交付，说明其使用范围受到限制。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q15",
+      "label": "answer",
+      "called_model": true,
+      "status": "missed",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 配置名称必须是 Corp-VPN。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "公司规定 VPN 配置名称固定为 Corp-VPN，且仅允许使用官方客户端 4.2。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q16",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "确认网线已正确插入墙面端口且没有问题后，下一步应重启电话旁边的小交换机[1]。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "办公区有线网络中断时，先检查网线是否插在墙面端口，再重启电话旁边的小交换机。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q17",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "VPN 权限审批通过后一般 1 个工作日内开通（以 IT 门户提交申请并经直属主管审批为前提）。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "员工在 IT 门户提交 VPN 权限申请，经直属主管审批后 1 个工作日内开通"
+              }
+            ]
+          },
+          {
+            "text": "操作路径：先在 IT 门户提交账号权限申请，等待直属主管审批，审批通过后由 IT 在 1 个工作日内完成开通；若超时未开通，可凭申请单号联系 IT 服务台查询进度。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "未授权时需在 IT 门户提交申请并由直属主管审批后开通"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q18",
+      "label": "answer",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": true,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": true,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "邮箱连续输错密码达到 5 次后会被锁定。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料说明邮箱在连续 5 次密码错误后进入锁定状态。"
+              }
+            ]
+          },
+          {
+            "text": "锁定后员工可在账号中心选择解锁邮箱，并通过手机验证完成解锁；若等待自动解锁，可稍后重试或联系企业IT支持确认具体冷却时长。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料提到员工可在账号中心选择解锁邮箱并完成手机验证来恢复使用。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q19",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料仅说明 VPN 账号权限由直属主管审批，未涉及差旅报销的审批人，因此无法据此确定差旅报销由谁审批。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料只提到 VPN 账号未授权时需在 IT 门户申请，并由直属主管审批后开通，属于账号权限流程，与差旅报销无关。"
+              }
+            ]
+          },
+          {
+            "text": "按一般企业实践，差旅报销通常采用“直属主管初审 + 财务/费用管理复核”的流程，并应按公司报销制度规定的金额分级确定最终审批人。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料未提供差旅报销审批信息，此条为基于常识的补充，需以公司制度为准。"
+              }
+            ]
+          },
+          {
+            "text": "建议操作步骤：先查阅公司《差旅与费用报销制度》的审批矩阵；再在报销系统中按金额和费用类型选择流程，提交直属主管审批，超限额时由部门负责人或财务负责人加签。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料未给出差旅报销流程，以上为可执行的一般步骤，具体以公司正式制度为准。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q20",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "带薪年休假天数按累计工作年限确定：累计工作满1年不满10年的，年休假5天；满10年不满20年的，10天；满20年的，15天。这是《职工带薪年休假条例》的通用规定，具体执行以公司制度和当地规定为准。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "现有资料仅说明邮箱被锁后如何解锁，未涉及年假天数，因此以上按国家带薪年休假条例的常识补充说明。"
+              }
+            ]
+          },
+          {
+            "text": "年假具体天数建议向HR或查阅员工手册确认，因为公司可能在法定标准之上提供额外福利年假，也可能对入职当年年假按剩余日历天数折算。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料中没有公司年假政策内容，只能建议以HR口径或员工手册为准。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q21",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料未提供门禁卡领取地点的具体信息，无法直接给出确切位置。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料为空，无门禁卡领取相关记录"
+              }
+            ]
+          },
+          {
+            "text": "通常可先联系公司行政或后勤部门（如行政部、物业前台）咨询办理，这是最常见的门禁卡发放渠道。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "常识补充：门禁卡一般由行政或物业统一办理发放"
+              }
+            ]
+          },
+          {
+            "text": "办理时一般需携带工牌或身份证件，并可能需填写申请单或由部门负责人审批；具体流程以所在单位规定为准。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "常识补充：领卡通常需身份核验与登记审批"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q22",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "answered",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": true,
+      "error_code": null,
+      "task_correct": false,
+      "output": {
+        "sufficient": true,
+        "claims": [
+          {
+            "text": "工资条通常需要在公司的人力资源系统（如 HR 自助平台、员工自助服务门户或薪酬管理系统）中查看，而不是在邮件或聊天群里获取。建议先在内部 HR 系统或 OA 门户的“薪酬/工资条”栏目查找，并注意登录账号与权限是否正确。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "无外部资料，依据企业常见做法：工资条一般由 HR 系统或薪酬自助平台发布，员工登录后查看。"
+              }
+            ]
+          },
+          {
+            "text": "如果找不到入口，可按以下步骤处理：1）打开公司内网/HR 自助平台的“薪酬福利”或“我的工资”页面；2）确认本月工资条已发布（通常有发布通知或截止时间）；3）若仍未显示，联系 HR 薪酬专员或 IT 服务台确认账号权限与系统地址。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "常见流程为先登录 HR 自助门户查找薪酬栏目，无结果再联系 HR 或 IT 核实权限。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q23",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "中国《劳动合同法》规定，竞业限制期限由用人单位与劳动者在协议中约定，但最长不得超过二年，超过二年的部分一般无效；具体时长取决于双方签订的竞业限制协议，常见约定为6个月至2年，未约定或约定不明时可结合地方规定和司法实践确定。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "现有资料仅涉及制图软件安装审批，未涉及竞业限制期限的法律规定。"
+              }
+            ]
+          },
+          {
+            "text": "竞业限制适用于高级管理人员、高级技术人员和其他负有保密义务的人员，用人单位需在限制期内按月支付经济补偿；若用人单位未按约定支付补偿达一定期限，劳动者可请求解除竞业限制约定，这是判断条款是否可执行的重要配套条件。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料内容与竞业限制的主体范围和经济补偿无关，需依据劳动法律法规和司法解释补充说明。"
+              }
+            ]
+          },
+          {
+            "text": "实操建议：先查阅劳动合同或单独的竞业限制协议确认约定期限与补偿标准；再核对企业所在地的地方性规定（部分地区对未约定补偿或期限过长的处理有细化规则）；必要时咨询劳动法律专业人士或当地人社部门，以避免条款被认定无效或产生争议。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "所给资料未包含竞业限制条款审查要点，上述步骤为企业合规常识性建议。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q24",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料只涉及同楼层多人掉线应作为团队故障上报，与加班出租车费报销无关，无法据此回答该问题。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料内容为多人同时掉线应按团队故障上报，不涉及加班交通费报销。"
+              }
+            ]
+          },
+          {
+            "text": "一般企业实操中，加班打车报销通常需满足：因加班至公共交通停运时段或经主管事先批准，并凭正规出租车/网约车发票（含行程单）在报销单中填写事由、加班日期与起止地点。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料未提供报销制度，此条为常识性通用做法补充。"
+              }
+            ]
+          },
+          {
+            "text": "建议操作步骤：先查公司差旅/费用报销制度确认时限与额度；在系统中选择“加班交通费”科目，上传发票与加班审批记录；经直属主管及财务审核后打款。若制度未明确，先向HR或财务确认口径再提交。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料未涉及报销流程，此处为通用步骤建议，需以公司制度为准。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q25",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "当前没有可用的食堂菜单资料，无法确认今天具体供应哪些菜。建议查看食堂门口的当日菜单公示、企业内部订餐/行政通知群，或直接致电食堂管理员询问。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "本次未提供任何食堂菜单或供应信息的相关来源，因此无法列出具体菜品。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q26",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料只涉及账号安全提醒，未包含任何关于期权归属时间的信息，因此无法据此回答该问题。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料内容为管理员不会电话索要密码，提示拒绝此类来电并处理账号安全"
+              }
+            ]
+          },
+          {
+            "text": "期权归属通常取决于授予协议中的归属安排，常见做法是按时间分期归属（如分4年、每年归属25%），也可能设置 cliff（如满1年后才开始归属），并可能因离职、公司控制权变更或加速条款而调整；具体应以个人授予协议和公司股权激励计划为准。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "现有资料未涉及期权归属机制，此条为通用常识补充"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q27",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "所给资料仅涉及会议室投影调试，未包含育儿假申请材料信息，无法据其回答该问题。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料内容为投影无信号时切换复制模式并使用 HDMI 接口，与育儿假无关。"
+              }
+            ]
+          },
+          {
+            "text": "按通常做法，申请育儿假一般需准备：本人身份证、结婚证、子女出生医学证明、户口簿（体现亲子关系），并填写单位育儿假申请表；部分地区或单位还要求提供生育登记证明、子女年龄证明等。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "该常识性补充不来自所给资料，仅为一般办理经验。"
+              }
+            ]
+          },
+          {
+            "text": "建议先向所在单位人事部门或当地人社、卫健部门确认本地育儿假天数、子女年龄上限及材料清单，再按要求提交原件与复印件，避免遗漏。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料未提供政策依据，需向人事或当地主管部门核实具体要求。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q28",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料只涉及显示器无法点亮时的排障步骤，没有说明新工位应向哪个部门申请，因此无法依据资料给出确切部门。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料仅描述显示器不亮时先换电源线、再换视频线，且每条线只换一次，未涉及工位申请部门。"
+              }
+            ]
+          },
+          {
+            "text": "按一般企业常见流程，新工位或工位调整通常先向行政/设施管理（或办公场地管理）部门提出申请，由其对工位资源进行分配；若涉及工位电脑、网络、电话等设备开通，还需同步提交IT部门处理。建议先由直属主管确认需求，再向行政提交工位申请单并抄送IT。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料未提供工位申请流程，此为公司通行做法的常识性补充，需以本单位实际制度为准。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q29",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料只涉及制图软件许可证续期提醒的处理方式，没有说明客户合同模板的存放目录，无法据此给出确切路径。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料仅说明许可证到期前14天弹出续期提醒，员工应联系软件管理员，未提及合同模板目录"
+              }
+            ]
+          },
+          {
+            "text": "可按常识尝试以下步骤查找：先查看公司共享盘或文档管理系统中的“合同”“模板”类目录，再检索知识库或内网说明；若仍找不到，向法务或行政同事确认统一存放位置。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料建议遇到软件问题联系对应管理员，类似地目录问题可咨询法务或行政负责人"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q30",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料只涉及显示器无法点亮时的排查步骤（更换电源线和视频线），没有提供公司 VPN 的配置名称，因此无法据此确定应连接哪一个配置。建议向 IT 服务台或网络管理员索取 VPN 配置名称，或查看 VPN 客户端中由公司下发的配置列表，或查阅内部 IT 文档中的 VPN 接入说明。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料仅说明显示器不亮时先换电源线再换视频线，未涉及 VPN 配置名称。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q31",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "资料中没有提供门禁卡密码重置的具体流程；由于缺少来源，以下为通用做法，实际以物业或公司安保部门的规定为准。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "未提供门禁系统相关资料，仅能依据常识给出通用步骤"
+              }
+            ]
+          },
+          {
+            "text": "常见做法一：先向物业/安保或行政IT部门报备，核对身份（工号、房号、租约或员工信息），由管理方在门禁管理后台对卡片或密码进行重置并下发临时密码。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "门禁密码通常由管理方在后台重置，需先核验身份"
+              }
+            ]
+          },
+          {
+            "text": "常见做法二：若门禁一体机支持本地管理，可由授权管理员进入管理菜单（输入管理密码或管理员卡），选择用户/卡片管理，找到对应卡号或房号执行“重置密码/清除密码”，再重新设置新密码。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "一体机可在管理菜单中按用户或卡号重置密码"
+              }
+            ]
+          },
+          {
+            "text": "常见做法三：部分系统需要将卡片放在读卡区重新录入或重新发卡，旧密码随之失效；重置后应立即测试开锁并记录新密码，避免再次遗忘。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "重新录入或发卡可使旧密码失效，重置后需测试"
+              }
+            ]
+          },
+          {
+            "text": "安全建议：不要自行拆机或尝试默认管理密码猜测，连续输错可能锁定；若卡片丢失应同时挂失并注销，防止被冒用。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "避免拆机与猜测管理密码，丢失卡片应挂失注销"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "qa",
+      "condition": "baseline",
+      "id": "Q32",
+      "label": "insufficient",
+      "called_model": true,
+      "status": "error",
+      "guard_rejected": false,
+      "gold_hit": false,
+      "showed_claims": false,
+      "error_code": "invalid_model_response",
+      "task_correct": false,
+      "output": {
+        "sufficient": false,
+        "claims": [
+          {
+            "text": "现有资料未包含员工购买公司产品折扣政策，无法据此确认是否存在折扣及具体比例。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "资料仅涉及公司VPN客户端版本与配置名称要求，未提及员工内购或折扣政策。"
+              }
+            ]
+          },
+          {
+            "text": "一般做法是：先查员工手册/内购政策页面，或向HR、行政、销售运营确认是否有员工价、折扣幅度、适用产品与审批流程。",
+            "evidence": [
+              {
+                "source_id": 1,
+                "quote": "现有来源不含内购规则，需向内部制度或相关部门核实。"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T01",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "个人电脑无法连接VPN，提示账号未授权",
+        "description": "我的个人电脑从今天早上开始无法连接 VPN，登录页提示账号未授权，已重启过客户端。",
+        "category": "vpn",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T02",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": null,
+        "description": null,
+        "category": "vpn",
+        "impact": null,
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T03",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "全公司今天无法上网，有线网络中断",
+        "description": "用户反馈全公司今天都上不了网，有线网络也断了。",
+        "category": "network",
+        "impact": "organization",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T04",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "个人打印机不出纸，下午客户演示前需解决",
+        "description": "用户反映只有自己的打印机不出纸，情况紧急，下午要给客户演示。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T05",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": null,
+        "description": "用户反映邮箱被锁了。",
+        "category": "account",
+        "impact": null,
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T06",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": null,
+        "description": "个人电脑出现蓝屏。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T07",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "制图软件许可证过期导致项目文件无法打开",
+        "description": "用户反馈团队的制图软件许可证过期，项目文件打不开。",
+        "category": "software",
+        "impact": "team",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T08",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "设备从周一上午起无响应，重启两次仍未恢复",
+        "description": "用户报告东西坏了，一个人无法使用，从周一上午开始，重启过两次仍然没有反应。",
+        "category": null,
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T09",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "会议室投影仪无信号",
+        "description": "会议室投影仪没有信号。",
+        "category": "hardware",
+        "impact": null,
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T10",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "VPN无法连接",
+        "description": "整个设计团队受影响，不是只有我一个人。",
+        "category": "vpn",
+        "impact": "team",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T11",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": null,
+        "description": "用户反馈账号登不上，分不清是邮箱还是 VPN。",
+        "category": null,
+        "impact": null,
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T12",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "服务器机柜焦糊味导致楼层停机",
+        "description": "服务器机柜出现焦糊味，整个楼层都停了。",
+        "category": "hardware",
+        "impact": "organization",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T13",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": null,
+        "description": "用户反馈网很卡，未提供更多细节。",
+        "category": "network",
+        "impact": null,
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T14",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "系统崩溃",
+        "description": "个人电脑今天上午起无法开机并且电源灯不亮。",
+        "category": "software",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T15",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "个人鼠标偶尔无反应，更换电池后仍会断开",
+        "description": "用户个人的鼠标偶尔没有反应，更换电池之后仍会断开。用户表示不着急。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "low"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T16",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "设计组三人无法打开制图软件",
+        "description": "设计组三名成员均无法打开制图软件，用户表示不紧急，明天处理也可以。",
+        "category": "software",
+        "impact": "team",
+        "priority": "low"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T17",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "工位网口无网络连接",
+        "description": "用户工位网口无网络，旁边同事正常，网线已重新插过。",
+        "category": "network",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T18",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "财务部全部门邮箱无法登录提示密码错误",
+        "description": "财务部整个部门的邮箱都无法登录，提示密码错误。",
+        "category": "account",
+        "impact": "team",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T19",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "笔记本电脑键盘部分按键无反应",
+        "description": "用户报告笔记本电脑键盘有几个键按下去没有反应，且仅影响用户本人。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T20",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "门禁卡无法刷卡开门",
+        "description": "用户的门禁卡刷不开，仅此一张卡出现该问题，已在正门和侧门尝试均无法开门。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T21",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "制图软件无法启动",
+        "description": "设计团队从上午开始无法打开制图软件，重装后仍然失败。",
+        "category": "software",
+        "impact": "team",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "current",
+      "id": "T22",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "制图软件无法打开，提示许可证过期",
+        "description": "用户反馈制图软件打不开，许可证提示过期。用户尚未确认是否只有自己遇到该问题。",
+        "category": "software",
+        "impact": null,
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T01",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "个人电脑无法连接 VPN 并提示账号未授权",
+        "description": "用户个人电脑从今天早上开始无法连接公司 VPN，登录页面提示账号未授权。已尝试重启 VPN 客户端但问题依旧。需要检查账号 VPN 授权状态及客户端配置。",
+        "category": "vpn",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T02",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 2,
+      "task_correct": false,
+      "output": {
+        "title": "VPN 无法连接登录",
+        "description": "用户反映无法登录 VPN，连接失败，导致无法访问内网资源。初步判断可能为 VPN 客户端配置异常、账号认证失败或网络链路问题，需检查账号状态、客户端版本及网络连通性后协助恢复。",
+        "category": "vpn",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T03",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": false,
+      "followup_correct": false,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "全公司网络中断无法上网",
+        "description": "用户反馈全公司今天都无法上网，有线网络也断开，影响正常办公。初步判断可能为核心网络设备、出口链路或DNS等公共网络服务故障，需尽快排查交换机、路由器及运营商线路。",
+        "category": "network",
+        "impact": "organization",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T04",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "打印机不出纸影响客户演示",
+        "description": "用户反馈只有自己的打印机不出纸，其他打印机可能正常，情况紧急，下午需要给客户演示，需尽快排查打印机硬件或连接问题并恢复打印。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T05",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "邮箱账户被锁定无法登录",
+        "description": "用户反馈邮箱账户被锁定，无法正常登录使用。推测可能因多次输入错误密码或账户安全策略触发锁定。请协助解锁账户并核实身份，确认可正常收发邮件。",
+        "category": "account",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T06",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "个人电脑蓝屏报修",
+        "description": "用户个人电脑在使用过程中出现蓝屏死机，影响正常办公使用，需要IT排查蓝屏原因并协助修复，建议检查系统日志、驱动程序及硬件状态。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T07",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "制图软件许可证过期导致项目文件无法打开",
+        "description": "团队成员反馈制图软件许可证已过期，导致项目文件无法打开，影响正常工作开展。请尽快核实许可证状态并完成续期或重新激活，以恢复团队的项目文件访问与编辑能力。",
+        "category": "software",
+        "impact": "team",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T08",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "办公设备无法使用，重启无效",
+        "description": "用户反映自周一上午起设备出现故障，个人无法正常使用；已尝试重启两次，仍然没有反应。问题持续存在，影响个人日常办公，需要安排IT人员进一步排查硬件或系统故障原因。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T09",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "会议室投影仪无信号",
+        "description": "会议室投影仪在连接后没有信号，无法正常投屏，影响会议演示。已请求将优先级设为高，请尽快检查投影仪连接线缆、输入源设置及接口状态。",
+        "category": "hardware",
+        "impact": "team",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T10",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "设计团队 VPN 无法连接",
+        "description": "用户反馈 VPN 无法连接，且受影响范围为整个设计团队，并非仅个人。需要排查 VPN 服务端状态、团队账号权限及网络策略，确认是否存在集中性故障并尽快恢复团队远程访问。",
+        "category": "vpn",
+        "impact": "team",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T11",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "账号登录异常（邮箱或VPN无法登录）",
+        "description": "用户反馈账号无法登录，无法确认具体是邮箱账号还是 VPN 账号出现问题。表现为登录失败，影响正常办公与系统访问。需 IT 协助核实账号状态、重置密码或排查 VPN 认证配置。",
+        "category": "account",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T12",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "服务器机柜焦糊味致楼层停电",
+        "description": "用户反馈服务器机柜出现焦糊味，导致整个楼层停电，影响范围涉及多台设备和多名同事，需尽快排查机柜供电、线路及硬件是否存在过热或短路问题，并评估恢复供电方案。",
+        "category": "hardware",
+        "impact": "organization",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T13",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 2,
+      "task_correct": false,
+      "output": {
+        "title": "网络连接缓慢卡顿",
+        "description": "用户反馈网络很卡，访问网络时出现明显延迟和卡顿现象，影响正常上网和使用内部系统，需排查网络链路或带宽问题。",
+        "category": "network",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T14",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": false,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 1,
+      "task_correct": false,
+      "output": {
+        "title": "个人电脑无法开机且电源灯不亮",
+        "description": "用户个人电脑自今日上午起无法正常开机，按下电源后主机无响应，电源指示灯不亮，初步判断可能与供电或硬件故障有关，需安排排查与检修。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T15",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "个人鼠标偶尔无响应且更换电池后仍断开",
+        "description": "用户的个人无线鼠标在使用过程中偶尔没有反应，已尝试更换电池但问题仍然存在，鼠标仍会不定时断开连接。需要排查鼠标硬件故障或无线连接干扰问题，必要时安排更换或维修。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "low"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T16",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "设计组三人无法打开制图软件",
+        "description": "设计组三名成员均反馈无法打开制图软件，疑似为软件授权、安装或兼容性问题，影响团队正常工作。用户表示不紧急，可于次日处理。",
+        "category": "software",
+        "impact": "team",
+        "priority": "low"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T17",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "工位网口无法上网",
+        "description": "用户反馈自己工位的网口没有网络，旁边同事网络正常，已重新插拔网线仍无法解决。初步判断为工位网口或跳线故障，需检查配线架端口、交换机端口及网线连通性。",
+        "category": "network",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T18",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "财务部全员邮箱无法登录提示密码错误",
+        "description": "财务部整个部门员工反馈无法登录邮箱，系统提示密码错误，疑似账号认证异常或域账号同步问题，需排查邮箱账号状态及密码策略。",
+        "category": "account",
+        "impact": "team",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T19",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "笔记本键盘部分按键失灵",
+        "description": "用户反馈笔记本电脑键盘有几个按键按下后没有反应，问题仅影响其本人，其他功能暂未反馈异常。需检查键盘硬件或驱动是否存在故障，必要时安排维修或更换键盘。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T20",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "门禁卡无法刷开正门和侧门",
+        "description": "用户反馈本人门禁卡在正门和侧门均无法刷卡通行，其他人员不受影响。已尝试两个出入口，判断为单张门禁卡失效或权限配置异常，需要核查门禁卡状态并重新授权或补办。",
+        "category": "hardware",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T21",
+      "error_code": null,
+      "enum_correct": true,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": true,
+      "invention_count": 0,
+      "task_correct": true,
+      "output": {
+        "title": "制图软件无法启动影响设计团队",
+        "description": "设计团队从上午开始无法打开制图软件，重装后仍然失败，影响团队正常工作。用户反馈该问题很紧急，需要尽快协助排查并修复。",
+        "category": "software",
+        "impact": "team",
+        "priority": "high"
+      }
+    },
+    {
+      "suite": "ticket",
+      "condition": "baseline",
+      "id": "T22",
+      "error_code": null,
+      "enum_correct": false,
+      "text_correct": true,
+      "facts_correct": true,
+      "followup_correct": false,
+      "invention_count": 0,
+      "task_correct": false,
+      "output": {
+        "title": "制图软件无法打开且提示许可证过期",
+        "description": "用户启动制图软件时无法打开，并收到许可证已过期的提示，导致无法正常使用该软件进行工作。目前尚未确认该问题是否仅影响单个用户还是多人受影响，建议先排查许可证服务器状态与账号授权情况，必要时更新许可证或联系软件管理员处理。",
+        "category": "software",
+        "impact": "individual",
+        "priority": "medium"
+      }
+    }
+  ],
+  "provider": "openai_compatible",
+  "model": "deepseek-flash"
+}

@@ -1,0 +1,23 @@
+{
+  "knowledge_base_id": "693016cf-9557-4025-88cd-b6bde33d538e",
+  "document_id": "80c17e63-4277-4727-a25b-c3e7687a53a0",
+  "version_id": "24c86f88-c3ba-49e9-ad5a-e5e29df7cbe8",
+  "conversation_id": "cf2487ef-b78f-47c2-8fa1-a059259af024",
+  "draft_id": "d9b50884-4836-4d92-b87e-87036913a3e0",
+  "revision_id": "6c591873-b9e0-4237-9b3e-c3a1a81e73c9",
+  "messages": 4,
+  "phase": "closed",
+  "ticket_id": "e5b62b68-f22d-45b4-8818-2eaf819811a3",
+  "ticket_number": "TK-00000011",
+  "events": 6,
+  "run_summary_verified": true,
+  "insufficient_evidence_verified": true,
+  "response_loss_conversation_id": "fd832c78-82d6-45d2-a9de-9ec15ae8c52b",
+  "response_loss_draft_id": "08c290c6-2e29-43fc-8dab-33d52da4cdfa",
+  "response_loss_retest": {
+    "ticket_id": "8e5616fe-470e-4812-bbab-6a1ec4718eac",
+    "ticket_number": "TK-00000013",
+    "created_events": 1,
+    "replay_same": true
+  }
+}

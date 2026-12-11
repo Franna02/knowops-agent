@@ -1,0 +1,48 @@
+2026-11-04 local acceptance final verification
+
+$ -m ruff check backend
+All checks passed!
+
+Exit code: 0
+
+$ -m ruff format --check backend
+83 files already formatted
+
+Exit code: 0
+
+$ npm.cmd --prefix frontend test
+
+> knowops-web@0.1.0 test
+> node --experimental-strip-types --test tests/*.test.ts
+
+✔ Only the submitter sees confirmation and reopen actions (0.8351ms)
+✔ Processing follows role and assignee, while closed tickets expose no write action (0.1936ms)
+✔ Unicode code points and trimmed whitespace match backend length rules (0.1353ms)
+✔ Unknown upload outcomes retain their identity across retries (0.1702ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 116.6292
+
+Exit code: 0
+
+$ npm.cmd --prefix frontend run build
+
+> knowops-web@0.1.0 build
+> tsc --noEmit && vite build
+
+vite v7.3.7 building client environment for production...
+transforming...
+✓ 39 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.53 kB │ gzip:  0.35 kB
+dist/assets/index-_LlboV-O.css   26.78 kB │ gzip:  6.49 kB
+dist/assets/index-hiS0D8FO.js   306.80 kB │ gzip: 94.24 kB
+✓ built in 1.06s
+
+Exit code: 0

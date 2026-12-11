@@ -1,0 +1,180 @@
+{
+  "date": "2026-11-04",
+  "executor": "Codex",
+  "scope": "business specification v1.0",
+  "source_sha256": "f0947556d6c1735c53b5871e4f18f7046f58d0823552d937390f59705c6ecc17",
+  "backend_passed": 171,
+  "frontend_passed": 4,
+  "migration_recheck_passed": 7,
+  "model_in_automated_tests": "explicit doubles; separate real-model demonstration",
+  "cases": [
+    {
+      "id": "UAT01",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT01]",
+      "seconds": "2.738"
+    },
+    {
+      "id": "UAT02",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT02]",
+      "seconds": "0.733"
+    },
+    {
+      "id": "UAT03",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT03]",
+      "seconds": "1.453"
+    },
+    {
+      "id": "UAT04",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT04]",
+      "seconds": "1.271"
+    },
+    {
+      "id": "UAT05",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT05]",
+      "seconds": "1.462"
+    },
+    {
+      "id": "UAT06",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT06]",
+      "seconds": "1.246"
+    },
+    {
+      "id": "UAT07",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT07]",
+      "seconds": "0.813"
+    },
+    {
+      "id": "UAT08",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT08]",
+      "seconds": "0.962"
+    },
+    {
+      "id": "UAT09",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT09]",
+      "seconds": "1.230"
+    },
+    {
+      "id": "UAT10",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT10]",
+      "seconds": "1.324"
+    },
+    {
+      "id": "UAT11",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT11]",
+      "seconds": "1.182"
+    },
+    {
+      "id": "UAT12",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT12]",
+      "seconds": "1.545"
+    },
+    {
+      "id": "UAT13",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT13]",
+      "seconds": "1.203"
+    },
+    {
+      "id": "UAT14",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT14]",
+      "seconds": "1.606"
+    },
+    {
+      "id": "UAT15",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT15]",
+      "seconds": "1.244"
+    },
+    {
+      "id": "UAT16",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT16]",
+      "seconds": "1.172"
+    },
+    {
+      "id": "UAT17",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT17]",
+      "seconds": "1.143"
+    },
+    {
+      "id": "UAT18",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT18]",
+      "seconds": "1.423"
+    },
+    {
+      "id": "UAT19",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT19]",
+      "seconds": "0.990"
+    },
+    {
+      "id": "UAT20",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT20]",
+      "seconds": "0.910"
+    },
+    {
+      "id": "UAT21",
+      "priority": "P0",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT21]",
+      "seconds": "0.871"
+    },
+    {
+      "id": "UAT22",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT22]",
+      "seconds": "1.158"
+    },
+    {
+      "id": "UAT23",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT23]",
+      "seconds": "1.462"
+    },
+    {
+      "id": "UAT24",
+      "priority": "P1",
+      "status": "passed",
+      "test": "tests.test_business_uat::test_specification_case[UAT24]",
+      "seconds": "1.240"
+    }
+  ]
+}
